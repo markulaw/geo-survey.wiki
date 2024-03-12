@@ -36,8 +36,8 @@ Initially, set the following fields:
 ```json
 {
     "id": 0,
-    "title": "Survey title",
-    "desription": "Survey description",
+    "title": "Sample survey",
+    "desription": "Survey showing how to create surveys",
     "zoom": 12,
     "center": [54.35, 18.64],
     "mapUrl": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -90,7 +90,7 @@ Initially, set the following fields:
 * (optional) <font color="purple">"acceptableDistance"</font> - the maximum distance [m] from the correct answer that will be scored, if not specified -> generic: 30 m (number)
 * <font color="purple">"geometry"</font>:
   - <font color="purple">"type"</font>: Point (Point type)
-  - <font color="purple">"coordinates"</font> - coordinates of the good answer [<font color="red">longitude! (number), latitude! (number)</font>]
+  - <font color="purple">"coordinates"</font> - coordinates (number) of the good answer [<font color="red">longitude!, latitude!</font>]
 10. (optional) <font color="purple">"scoringCategories"</font> - scoring categories (array):
 * <font color="purple">"name"</font> - category name (string) 
 * <font color="purple">"score"</font> - maximum number of points to be obtained in the category (number)
@@ -134,7 +134,7 @@ Initially, set the following fields:
 6. (optional) <font color="purple">"mapZoom"</font> - map zoom only in this question (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
 7. (optional) <font color="purple">"accetableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
 8. <font color="purple">"type"</font> - GeoJSON type (string - "Polygon")
-9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [[longitude!, latitude!], [...]])
+9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [ [longitude!, latitude!], [...] ] )
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
 {
@@ -179,7 +179,7 @@ Initially, set the following fields:
 6. (optional) <font color="purple">"mapZoom"</font> - map zoom only in this question (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
 7. (optional) <font color="purple">"accetableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
 8. <font color="purple">"type"</font> - GeoJSON type (string - "Polygon")
-9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [[longitude!, latitude!], [...]])
+9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [ [longitude!, latitude!], [...] ] )
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
 {
@@ -241,13 +241,13 @@ Initially, set the following fields:
 {
         "id": 5,
         "answerType": "MultipleChoice",
-        "question": "question content",
+        "question": "What is your level of satisfaction with the living conditions in your local community?",
         "answer": {
           "geometry": {
             "type": "MultipleChoice"
           },
-          "answers": ["answer 1", "answer 2", "answer 3", "answer 4"],
-          "points": [1, 1, 1, 0]
+          "answers": ["Very satisfied", "Rather satisfied", "Neutral", "Rather dissatisfied", "Very dissatisfied"],
+          "points": [1, 1, 1, 0, 0]
         }
 },
 ```
@@ -267,7 +267,7 @@ Initially, set the following fields:
 {
         "id": 6,
         "answerType": "SingleImage",
-        "question": "question content?",
+        "question": "Choose the place that seems safest to you.",
         "answer": {
           "geometry": {
             "type": "SingleImage"
@@ -299,7 +299,7 @@ Initially, set the following fields:
 {
         "id": 7,
         "answerType": "Images",
-        "question": "question content",
+        "question": "Point out maps that are readable to you.",
         "img": "/images/img0.png",
         "answer": {
           "geometry": {
@@ -329,7 +329,7 @@ Initially, set the following fields:
 {
         "id": 8,
         "answerType": "Slider",
-        "question": "question content",
+        "question": "What is your percentage of satisfaction with the peacefulness of your neighborhood?",
         "answer": {
           "geometry": {
             "type": "Slider",
@@ -352,19 +352,36 @@ Initially, set the following fields:
 {
         "id": 9,
         "answerType": "Table",
-        "question": "question content",
+        "question": "Have you visited Gdansk via:",
         "answer": {
           "geometry": {
             "type": "Table"
           },
           "table": [
-            "row 1",
-            "row 2",
-            "row 3",
-            "row 4"
+            "Airplane",
+            "Train",
+            "Bus",
+            "Car"
           ],
-          "answers": ["answer 1", "answer 2", "answer 3"],
-          "points": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+          "answers": [
+            "Never",
+            "Once",
+            "Several times"
+          ],
+          "points": [
+            0,
+            0.5,
+            1,
+            0,
+            0.5,
+            1,
+            0,
+            0.5,
+            1,
+            0,
+            1,
+            1
+          ],
         }
 }
 ```
