@@ -1,7 +1,6 @@
 # How to start the app?
 The application can be launched in three ways:
 - [via Docker containers](#locally-docker-containers);
-- [locally with commands](#locally-cmds);
 - [through AWS](#AWS);
 
 ## <span id="locally-docker-containers"></span> Locally: Docker containers 
@@ -36,69 +35,6 @@ docker-compose logs -f
 4. Cleanup - to stop and remove all services run:
 ```shell
 docker-compose down
-```
-
-## <span id="locally-cmds"></span>Locally: commands
-
-- [Locally: commands](#locally-cmds)
-  - [Prerequisites](#prerequisites-2)
-  - [Set up the application](#setup) 
-    - [Frontend](#frontend)
-    - [Backend](#backend)
-    - [Nginx](#nginx)
-    - [MongoDB](#mongodb)
-
-### <span id="prerequisites-2"></span>Prerequisites
-
-Make sure you have **Node.js**, **MongoDB** and **nginx** installed. If not:
-1. Install Node.js:
-
-- Go to the Node.js website and download the appropriate version for your operating system;
-- Ensure that npm (Node.js package manager) is also installed, as it's needed to install project dependencies.
-
-2. Install MongoDB:
-
-- Download and install MongoDB from the official MongoDB website.
-
-3. Install nginx:
-
-- If you want to use the nginx HTTP server, you can download and install it from the official nginx website.
-
-
-### <span id="setup"></span>Set up the application
-Clone the repository containing the application code to your local computer.
-#### <span id="frontend"></span>Frontend
-Navigate to the frontend directory and install dependencies using npm:
-```shell
-cd frontend
-npm install
-```
-Start the application:
-```shell
-npm start
-```
-
-#### <span id="backend"></span>Backend
-Navigate to the backend directory and install dependencies using npm:
-```shell
-cd ../backend
-npm install
-```
-Start the application:
-```shell
-npm start
-```
-
-#### <span id="nginx"></span>Nginx
-If you've decided to use nginx as the HTTP server, start nginx and load the configuration file:
-```shell
-nginx -c ../nginx/default.conf
-```
-
-#### <span id="mongodb"></span>MongoDB
-Start the MongoDB server by executing the command:
-```shell
-mongod
 ```
 
 ## AWS
