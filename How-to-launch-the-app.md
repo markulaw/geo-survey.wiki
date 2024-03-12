@@ -1,6 +1,7 @@
 # How to start the app?
 The application can be launched in three ways:
 - [via Docker containers](#locally-docker-containers);
+- [via Docker images](#locally-docker-images);
 - [through AWS](#AWS);
 
 ## <span id="locally-docker-containers"></span> Locally: Docker containers 
@@ -20,6 +21,41 @@ To make the application available locally for debugging purposes we will:
 docker-compose build --no-cache
 ```
 
+2. Then, run command to start all services:
+```shell
+docker-compose up -d
+```
+> The application will be available at: `http://localhost/dashboard`
+
+
+3. To view services logs run:
+```shell
+docker-compose logs -f
+```
+
+4. Cleanup - to stop and remove all services run:
+```shell
+docker-compose down
+```
+
+## <span id="locally-docker-images"></span> Locally: Docker images 
+- [Debug (local) deployment](#debug-local-deployment-img)
+  - [Application docker-compose deployment](#application-docker-compose-deployment-1-img)
+
+### <span id="debug-local-deployment-img"></span>Debug (local) deployment
+
+**You can pull images that were previously pushed on github.**
+
+To make the application available locally for debugging purposes we will:
+* deploy the application on local machine using docker-compose;
+
+### <span id="application-docker-compose-deployment-1-img"></span>Application docker-compose deployment
+
+**Steps to be executed on local machine**
+1. Pull Docker images:
+```shell
+docker-compose pull 
+```
 2. Then, run command to start all services:
 ```shell
 docker-compose up -d
