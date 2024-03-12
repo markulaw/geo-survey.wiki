@@ -40,19 +40,19 @@ Initially, set the following fields:
     "desription": "Survey description",
     "zoom": 12,
     "center": [54.35, 18.64],
-    "mapUrl": <mapUrl>,
-    "summary": true/false,
+    "mapUrl": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "summary": true,
     "summaryDetails": {
       "thanks": {
-        "generic": true/false,
-        "custom": "custom summary/thanks"
+        "generic": true,
+        "custom": "We are very grateful for your participation in this survey."
       },
       "points": {
         "pointsWithoutConditions": 50,
         "pointsAbovePercentage": 50
       },
       "percentage" : {
-        "percentageWithoutConditions": true/false,
+        "percentageWithoutConditions": true,
         "percentageAboveThreshold": 50
       },
       "categories": {
@@ -60,8 +60,8 @@ Initially, set the following fields:
         "theBestCategorySummaryDescription": true
       }
     },
-    "categories": true/false,
-    "categoriesNames": [],
+    "categories": true,
+    "categoriesNames": ["Spatiality", "Navigation", "Observation"],
     "questions": [
 ```
 ### Types of questions
@@ -98,7 +98,7 @@ Initially, set the following fields:
 {
         "id": 1,
         "answerType": "Point",
-        "question": "Question content",
+        "question": "Select the building of the City Hall in Gdańsk.",
         "mapUrlForQuestion": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         "mapCenter": [52.114503, 19.423561],
         "mapZoom": 6.5,
@@ -110,14 +110,18 @@ Initially, set the following fields:
           },
           "scoringCategories": [
             {
-              "name": "name 1",
+              "name": "Spatiality",
               "score": 1
             },
             {
-              "name": "name 2",
+              "name": "Navigation",
               "score": 1
             },
-            {[...]}
+            {
+              "name": "Observation",
+              "score": 0
+            },
+          ]
       },
 ```
 
@@ -130,13 +134,13 @@ Initially, set the following fields:
 6. (optional) <font color="purple">"mapZoom"</font> - map zoom only in this question (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
 7. (optional) <font color="purple">"accetableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
 8. <font color="purple">"type"</font> - GeoJSON type (string - "Polygon")
-9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates array - [[longitude! (number), latitude! (number)], [...]])
+9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [[longitude!, latitude!], [...]])
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
 {
         "id": 2,
         "answerType": "LineString",
-        "question": "question content",
+        "question": "Show the shortest route from City Hall to Forum Gdańsk.",
         "mapCenter": [52.114503, 19.423561],
         "mapZoom": 6.5,
         "answer": {
@@ -175,13 +179,13 @@ Initially, set the following fields:
 6. (optional) <font color="purple">"mapZoom"</font> - map zoom only in this question (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
 7. (optional) <font color="purple">"accetableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
 8. <font color="purple">"type"</font> - GeoJSON type (string - "Polygon")
-9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates array - [[longitude! (number), latitude! (number)], [...]])
+9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [[longitude!, latitude!], [...]])
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
 {
         "id": 3,
         "answerType": "Polygon",
-        "question": "question content",
+        "question": "Select the area of the Main City district in Gdańsk.",
         "mapCenter": [52.114503, 19.423561],
         "mapZoom": 6.5,
         "answer": {
@@ -214,13 +218,13 @@ Initially, set the following fields:
 {
         "id": 4,
         "answerType": "SingleChoice",
-        "question": "question content",
+        "question": "How would you rate your knowledge of Gdansk?",
         "answer": {
           "geometry": {
             "type": "SingleChoice"
           },
-          "answers": ["answer 1", "answer 2", "answer 3", "answer 4"],
-          "points": [1, 1, 1, 0]
+          "answers": ["High", "Medium", "Low"],
+          "points": [1, 1, 0]
         }
 },
 ```
