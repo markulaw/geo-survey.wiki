@@ -262,16 +262,18 @@ Initially, set the following fields:
 {
         "id": 5,
         "answerType": "MultipleChoice",
-        "question": "What is your level of satisfaction with the living conditions in your local community?",
+        "question": "Which of the following activities bring you joy in your local community? (Select all that apply)?",
         "answer": {
           "geometry": {
             "type": "MultipleChoice"
           },
-          "answers": ["Very satisfied", "Rather satisfied", "Neutral", "Rather dissatisfied", "Very dissatisfied"],
+          "answers": ["Attending community events", "Exploring nature trails", "Visiting local parks", "Interacting with local art installations", "Participating in community sports events"],
           "points": [1, 1, 1, 0, 0]
         }
 },
 ```
+
+![image](https://github.com/markulaw/geo-survey/assets/62136542/843562a5-c29f-476f-988b-6852b7d33d7f)
 
 ---
 
@@ -318,7 +320,7 @@ Initially, set the following fields:
 3. <font color="purple">"question"</font> - question content (string)
 4. (optional - <font color="red">can be to added in all types of questions</font>) <font color="purple">"img"</font> - image under the question (string - a path to an image)
 5. <font color="purple">"type"</font> - type (string - "Images")
-6. <font color="purple">"answers"</font> - an array of available image answer choices (string [] - paths to images)
+6. <font color="purple">"answers"</font> - an array of available image answer choices (string [] - paths to images without their extensions)
 7. <font color="purple">"points"</font> - scoring for selected answers, answer from first index -> points from first index (number [])
 8. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
@@ -326,23 +328,25 @@ Initially, set the following fields:
         "id": 7,
         "answerType": "Images",
         "question": "Point out maps that are readable to you.",
-        "img": "/images/img0.png",
+        "img": "/api/images/img0",
         "answer": {
           "geometry": {
             "type": "Images"
           },
           "answers": [
-            "/images/img1.png",
-            "/images/img2.png",
-            "/images/img3.png",
-            "/images/img4.png",
-            "/images/img5.png",
-            "/images/img6.png"
+            "/api/images/img1",
+            "/api/images/img2",
+            "/api/images/img3",
+            "/api/images/img4",
+            "/api/images/img5,
+            "/api/images/img6"
           ],
           "points": [-0.25, 0.25, 0.25, -0.25, 0.25, 0.25]
         }
 }
 ```
+
+![image](https://github.com/markulaw/geo-survey/assets/62136542/72d51db1-e03d-4a47-9827-0b55ef7f7cf4)
 
 ---
 
@@ -351,8 +355,10 @@ Initially, set the following fields:
 2. <font color="purple">"answerType"</font> - answer type (string - "Slider")
 3. <font color="purple">"question"</font> - question content (string)
 4. <font color="purple">"type"</font> - type (string - "Slider")
-5. <font color="purple">"goodAnswer"</font> - a correct answer that will be scored
-6. (optional) <font color="purple">"scoringCategories"</font> - as above
+5. <font color="purple">"minSlider"</font> - the lowest value of the slider (number)
+6. <font color="purple">"maxSlider"</font> - the highest value of the slider (number)
+7. <font color="purple">"goodAnswer"</font> - a correct answer that will be scored
+8. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
 {
         "id": 8,
@@ -360,12 +366,16 @@ Initially, set the following fields:
         "question": "What is your percentage of satisfaction with the peacefulness of your neighborhood?",
         "answer": {
           "geometry": {
-            "type": "Slider",
+            "type": "Slider"
           },
+          "minSlider": 0,
+          "maxSlider": 100,
           "goodAnswer": 50
-        },
+        }
 },
 ```
+
+![image](https://github.com/markulaw/geo-survey/assets/62136542/20ec862e-8ff2-42a4-898d-b464216bf0ef)
 
 ---
 
