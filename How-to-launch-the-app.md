@@ -4,6 +4,10 @@ The application can be launched in three ways:
 - [via Docker images](#locally-docker-images);
 - [through AWS](#AWS);
 
+**Default login credentials for the administration panel (/adminPanel):**
+- user: admin
+- password: adminadmin
+
 ## <span id="locally-docker-containers"></span> Locally: Docker containers 
 - [Debug (local) deployment](#debug-local-deployment)
   - [Application docker-compose deployment](#application-docker-compose-deployment-1)
@@ -26,7 +30,7 @@ docker-compose build --no-cache
 docker-compose up -d
 ```
 > The application will be available at: `http://localhost/dashboard`
-
+> The admin panel will be available at: `http://localhost/adminPanel`
 
 3. To view services logs run:
 ```shell
@@ -61,7 +65,7 @@ docker-compose pull
 docker-compose up -d
 ```
 > The application will be available at: `http://localhost/dashboard`
-
+> The admin panel will be available at: `http://localhost/adminPanel`
 
 3. To view services logs run:
 ```shell
@@ -168,7 +172,7 @@ cd geosurveys
 docker-compose up -d
 ```
 > The application will be available at: `http://<ec2-public-dns>/dashboard`
-
+> The admin panel will be available at: `http://<ec2-public-dns>/adminPanel`
 
 3. To view services logs run:
 ```shell
