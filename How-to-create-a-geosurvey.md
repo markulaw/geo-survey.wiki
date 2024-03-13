@@ -77,6 +77,8 @@ Initially, set the following fields:
 * [Slider;](#slider)
 * [Table;](#table)
 
+---
+
 #### <span id="point"></span> Point type question
 1. <font color="purple">"id"</font> - question number (number)
 2. <font color="purple">"answerType"</font> - answer type (string - "Point")
@@ -125,6 +127,10 @@ Initially, set the following fields:
       },
 ```
 
+![image](https://github.com/markulaw/geo-survey/assets/62136542/15706ec2-c48f-4e53-84d6-3bb5fecd058a)
+
+---
+
 #### <span id="linestring"></span> LineString type question
 1. <font color="purple">"id"</font> - survey number (number)
 2. <font color="purple">"answerType"</font> - answer type (string - "LineString")
@@ -170,6 +176,11 @@ Initially, set the following fields:
         }
       },
 ```
+
+![image](https://github.com/markulaw/geo-survey/assets/62136542/ae722072-dbb2-4374-a892-efdff9a478ca)
+
+---
+
 #### <span id="polygon"></span> Polygon type question
 1. <font color="purple">"id"</font> - survey number (number)
 2. <font color="purple">"answerType"</font> - answer type (string - "Polygon")
@@ -206,7 +217,12 @@ Initially, set the following fields:
       },
 ```
 
+![image](https://github.com/markulaw/geo-survey/assets/62136542/6b05a4ed-c3b9-4952-a956-3ed3d467e9cf)
+
+---
+
 #### <span id="singlechoice"></span> Single choice type question
+
 1. <font color="purple">"id"</font> - survey number (number)
 2. <font color="purple">"answerType"</font> - answer type (string - "SingleChoice")
 3. <font color="purple">"question"</font> - question content (string)
@@ -214,6 +230,7 @@ Initially, set the following fields:
 5. <font color="purple">"answers"</font> - an array of available answer choices (string [])
 6. <font color="purple">"points"</font> - scoring for selected answers, answer from first index -> points from first index (number [])
 7. (optional) <font color="purple">"scoringCategories"</font> - as above
+
 ```json
 {
         "id": 4,
@@ -228,6 +245,10 @@ Initially, set the following fields:
         }
 },
 ```
+
+![image](https://github.com/markulaw/geo-survey/assets/62136542/b22f4a39-1ccb-490e-b520-09d54f7e3eea)
+
+---
 
 #### <span id="multiplechoices"></span> Multiple choices type question
 1. <font color="purple">"id"</font> - survey number (number)
@@ -251,6 +272,8 @@ Initially, set the following fields:
         }
 },
 ```
+
+---
 
 #### <span id="singleimage"></span> Single image choice type question
 
@@ -282,6 +305,9 @@ Initially, set the following fields:
         }
 },
 ```
+![image](https://github.com/markulaw/geo-survey/assets/62136542/cf025b05-b1d3-4d05-8232-a6ff77e432bb)
+
+---
 
 #### <span id="multipleimages"></span> Multiple images choice type question
 
@@ -318,6 +344,8 @@ Initially, set the following fields:
 }
 ```
 
+---
+
 #### <span id="slider"></span> Slider type question
 1. <font color="purple">"id"</font> - survey number (number)
 2. <font color="purple">"answerType"</font> - answer type (string - "Slider")
@@ -338,6 +366,8 @@ Initially, set the following fields:
         },
 },
 ```
+
+---
 
 #### <span id="table"></span> Table type question
 1. <font color="purple">"id"</font> - survey number (number)
@@ -385,3 +415,5 @@ Initially, set the following fields:
         }
 }
 ```
+![image](https://github.com/markulaw/geo-survey/assets/62136542/13351ecf-7d35-4c2e-8e9d-4ba9573d0c16)
+
