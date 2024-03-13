@@ -8,6 +8,10 @@ The application can be launched in three ways:
 - user: admin
 - password: adminadmin
 
+After the first login, the password can be changed in the admin panel in the 'PASSWORD CHANGE' section.
+
+![image](https://github.com/markulaw/geo-survey/assets/62136542/55c81390-78c9-45b2-8891-1e456042cf9e)
+
 ## <span id="locally-docker-containers"></span> Locally: Docker containers 
 - [Debug (local) deployment](#debug-local-deployment)
   - [Application docker-compose deployment](#application-docker-compose-deployment-1)
@@ -30,6 +34,9 @@ docker-compose build --no-cache
 docker-compose up -d
 ```
 > The application will be available at: `http://localhost/dashboard`
+![image](https://github.com/markulaw/geo-survey/assets/62136542/e80ca15b-5f4b-4b56-bb2a-beca2b5e34d0)
+
+
 > The admin panel will be available at: `http://localhost/adminPanel`
 
 3. To view services logs run:
@@ -65,6 +72,7 @@ docker-compose pull
 docker-compose up -d
 ```
 > The application will be available at: `http://localhost/dashboard`
+
 > The admin panel will be available at: `http://localhost/adminPanel`
 
 3. To view services logs run:
