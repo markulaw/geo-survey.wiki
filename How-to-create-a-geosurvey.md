@@ -67,15 +67,15 @@ Initially, set the following fields:
 ### Types of questions
 **Create questions by choosing their question type:**
 
-* [Point;](#point)
-* [LineString;](#linestring)
-* [Polygon;](#polygon)
-* [Single choice;](#singlechoice)
-* [Multiple choices;](#multiplechoices)
-* [Single image;](#singleimage)
-* [Multiple images;](#multipleimages)
-* [Slider;](#slider)
-* [Table;](#table)
+* [Point;](#-point-type-question)
+* [LineString;](#-linestring-type-question)
+* [Polygon;](#-polygon-type-question)
+* [Single choice;](#-single-choice-type-question)
+* [Multiple choices;](#-multiple-choices-type-questions)
+* [Single image;](#-single-image-choice-type-question)
+* [Multiple images;](#-multiple-images-choice-type-question)
+* [Slider;](#-slider-type-question)
+* [Table;](#-table-type-question)
 
 ---
 
