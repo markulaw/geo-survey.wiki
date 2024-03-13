@@ -1,8 +1,8 @@
 # How to start the app?
 The application can be launched in three ways:
-- [via Docker containers](#locally-docker-containers);
-- [via Docker images](#locally-docker-images);
-- [through AWS](#AWS);
+- [via Docker containers](#-locally-docker-containers);
+- [via Docker images](#-locally-docker-images);
+- [through AWS](#aws);
 
 **Default login credentials for the administration panel (/adminPanel):**
 - user: admin
@@ -91,7 +91,7 @@ docker-compose down
   - [Prerequisites](#prerequisites)
   - [Production deployment](#production-deployment)
     - [AWS EC2 deployment](#aws-ec2-deployment)
-    - [Application docker-compose deployment](#application-docker-compose-deployment)
+    - [Application docker-compose deployment](#application-docker-compose-deployment-2)
     - [Cleanup](#cleanup)
 
 
