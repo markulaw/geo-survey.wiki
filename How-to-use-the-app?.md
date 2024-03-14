@@ -46,7 +46,7 @@
 
 * add images to your survey, download and delete existing ones in 'IMAGE MANAGEMENT' section;
 
-![image](https://github.com/markulaw/geo-survey/assets/62136542/78e34c7e-7fa1-4161-92d9-2be4cefb9a11)
+![image](https://github.com/markulaw/geo-survey/assets/62136542/5b1804e7-91cb-49bb-bc2c-73df45167bca)
 
 * download the answers to a json file and to a csv file in 'SURVEY RESPONSES' section;
 
