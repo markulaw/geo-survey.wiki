@@ -346,7 +346,7 @@ Initially, set the following fields:
 }
 ```
 
-![image](https://github.com/markulaw/geo-survey/assets/62136542/72d51db1-e03d-4a47-9827-0b55ef7f7cf4)
+![image](https://github.com/markulaw/geo-survey/assets/62136542/c6c26791-5c7e-4e82-a198-5821628bb718)
 
 ---
 
