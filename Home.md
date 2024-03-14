@@ -16,5 +16,5 @@ feedback to the respondent (thanking/evaluating the skill level in the
 categories asked); 
 - adding new surveys, deletion of existing ones along with the answers to them and visual
 representation of summary scores in the form of graphs (all in /adminPanel); 
-- a bilingual interface (Polish/English).
+- a bilingual interface (Polish/English);
 - possibility to study the relationship between space and evoked emotions through surveys and qualitative and quantitative analysis of the collected information using statistical techniques.
