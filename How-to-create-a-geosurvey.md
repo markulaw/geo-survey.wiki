@@ -338,7 +338,7 @@ Initially, set the following fields:
             "/api/images/img2",
             "/api/images/img3",
             "/api/images/img4",
-            "/api/images/img5,
+            "/api/images/img5",
             "/api/images/img6"
           ],
           "points": [-0.25, 0.25, 0.25, -0.25, 0.25, 0.25]
