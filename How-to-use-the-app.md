@@ -1,4 +1,4 @@
-# How to use the app?
+# How to use the app
 
 ## Respondent
 
