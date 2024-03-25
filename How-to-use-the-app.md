@@ -7,7 +7,7 @@
 
 2. Choose a language from the drop-down list.
 
-3. Select a survey.
+3. Select a survey. To filter visible surveys, input the first letters of the searched survey name in the address bar after '/dashboard/'.
 
 4. Complete your data. You will be given a random ID (your data will be anonymous).
  
