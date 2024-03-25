@@ -2,7 +2,7 @@
 
 ## Respondent
 
-1. Go to '/dashbord'.
+1. Go to '/dashboard'.
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/195c2cea-028b-44a9-b045-b6f76038f394)
 
 2. Choose a language from the drop-down list.
@@ -28,7 +28,7 @@
 
 ## Administrator
 
-1. Go to '/adminPanel' and log in (user: admin, password: adminadmin).
+1. Go to '/adminPanel' and log in (user: admin, default password: adminadmin).
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/a82a0ac8-86c2-4045-8a03-4e9f8a79fe12)
 
@@ -40,19 +40,19 @@
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/c326b708-0a76-4cac-a5cb-e7a3f405ef28)
 
-* add a new survey, download and delete an existing one in 'SURVEY MANAGEMENT' section (before that create .json file according to [this instruction](https://github.com/markulaw/geo-survey/wiki/How-to-create-a-geosurvey);
-
-![image](https://github.com/markulaw/geo-survey/assets/62136542/7fc7c27b-c23a-4930-a7d0-e7b65d6cc9c0)
-
-* add images to your survey, download and delete existing ones in 'IMAGE MANAGEMENT' section;
+* add a new survey, or download/delete existing ones in 'SURVEY MANAGEMENT' section (see [this instruction](https://github.com/markulaw/geo-survey/wiki/How-to-create-a-geosurvey) on how to create a proper survey .json file);
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/5b1804e7-91cb-49bb-bc2c-73df45167bca)
 
-* download the answers to a json file and to a csv file in 'SURVEY RESPONSES' section;
+* add images to your survey, or download/delete existing ones in 'IMAGE MANAGEMENT' section;
+
+
+
+* download survey answers to a json file and/or a csv file in 'SURVEY RESPONSES' section;
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/38bd9bc2-4d25-4c2a-ac27-54ccf8a0c40e)
 
-* see the answers in the table and charts (click 'SHOW ANSWERS' button in 'SURVEY RESPONSES' section);
+* see available answers in form of tables and charts by clicking the 'SHOW ANSWERS' button in 'SURVEY RESPONSES' section;
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/659eda5f-a4b4-4cba-8dde-313bfd119195)
 
