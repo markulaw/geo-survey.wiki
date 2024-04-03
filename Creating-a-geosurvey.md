@@ -1,12 +1,14 @@
-# How to create a geosurvey
+# How to prepare a geosurvey
 The application can function as a **simple survey**, **geo-survey** (a combination of survey and digital maps) and **survey
 survey of the spatial distribution of emotions** depending on the options selected.
 
-Go to the administration panel (/adminPanel) to the 'Survey management ' tab.  In the section 'Add a new survey', upload the .json file you have prepared with regard to the next instructions. Place the images you wish to include in the survey in 'Image management' under 'Add an image to the survey'. 
+Surveys need to be prepared in JSON format, with properly formatted header and question nodes. Every survey may contain an arbitrary number of questions, and there are no limitation on combining different question types in a single survey. The instructions on preparing a survey JSON are given below. 
+First-time users are encouraged to start by modifying the sample surveys located in the '/backend/src/data/' folder.
+Prepared survey JSON files may be uploaded to the server through the administration panel (/adminPanel) 'Add a new survey' section in the 'Survey management' tab. If the survey uses images, they may be uploaded separately via the 'Add an image to the survey' section in the 'Image management' tab . 
 
-The sample surveys are located in the repository in the path '/backend/src/data/'.
 
-## How to create .json file
+
+## Creating the .json file
 ### Beginning of the survey
 Initially, set the following fields:
 1. <font color="purple">"title"</font> - survey name (string)
