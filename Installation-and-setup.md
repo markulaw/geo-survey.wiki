@@ -1,4 +1,4 @@
-# How to start the app?
+# Setting up the application
 The application can be launched in three ways:
 - [via Docker containers](#-locally-docker-containers);
 - [via Docker images](#-locally-docker-images);
