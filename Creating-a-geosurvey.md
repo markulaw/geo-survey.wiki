@@ -12,7 +12,7 @@ Prepared survey JSON files may be uploaded to the server through the administrat
 ### Beginning of the survey
 Initially, set the following fields:
 1. <font color="purple">"title"</font> - survey name (string)
-2. <font color="purple">"desription"</font> - survey description (string)
+2. <font color="purple">"description"</font> - survey description (string)
 3. <font color="purple">"zoom"</font> - map zoom (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
 4. <font color="purple">"center"</font> - the point on which the map is centered (coordinates [latitude (number), longitude (number)])
 5. <font color="purple">"mapUrl"</font> - map URL (URL, for example from mapbox)
@@ -39,7 +39,7 @@ Initially, set the following fields:
 {
     "id": 0,
     "title": "Sample survey",
-    "desription": "Survey showing how to create surveys",
+    "description": "Survey showing how to create surveys",
     "zoom": 12,
     "center": [54.35, 18.64],
     "mapUrl": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
