@@ -10,19 +10,15 @@
 3. Select a survey. To filter visible surveys, input the first letters of the searched survey name in the address bar after '/dashboard/'.
 
 4. Complete your data. You will be given a random ID (your data will be anonymous).
- 
-![image](https://github.com/markulaw/geo-survey/assets/62136542/761f9e3b-ec37-4348-ad31-062c38d1219d)
+![image](https://github.com/markulaw/geo-survey/assets/61965733/ce456d77-0cfa-46cc-91d9-c7cf72e5f3ba)
 
-5. Fill out a survey.
-
+5. Fill out the survey.
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/d92a81bd-9556-4449-a3af-198e6f259f3e)
 
 6. Confirm the answers and send the survey.
-
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/e4337b12-0ad8-45ec-aa0b-f974b4735610)
 
 7. (optional) A thank you/summary/your results will be displayed.
-
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/0d75eba0-c55b-425d-8827-cc3cb1ce7562)
 
 
