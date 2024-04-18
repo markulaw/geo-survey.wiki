@@ -73,7 +73,7 @@ Initially, set the following fields:
 * [LineString;](#-linestring-type-question)
 * [Polygon;](#-polygon-type-question)
 * [Single choice;](#-single-choice-type-question)
-* [Multiple choices;](#-multiple-choices-type-questions)
+* [Multiple choices;](#-multiple-choices-type-question)
 * [Single image;](#-single-image-choice-type-question)
 * [Multiple images;](#-multiple-images-choice-type-question)
 * [Slider;](#-slider-type-question)
