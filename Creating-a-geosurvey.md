@@ -50,7 +50,7 @@ Initially, set the following fields:
         "custom": "We are very grateful for your participation in this survey."
       },
       "points": {
-        "pointsWithoutConditions": 50,
+        "pointsWithoutConditions": false,
         "pointsAbovePercentage": 50
       },
       "percentage" : {
