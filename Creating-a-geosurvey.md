@@ -27,6 +27,7 @@ Initially, set the following fields:
 * (optional) <font color="purple">"percentageAboveThreshold"</font> - the number of percentage of points above which the total percentage of points obtained will be displayed (number)
 * (optional) <font color="purple">"categoriesDescriptionAboveThresholdPercentage"</font> - the number of percentages needed to display the description of the category in which the respondent scored the highest number of points (number)
 * (optional) <font color="purple">"theBestCategorySummaryDescription"</font> - true/false (boolean, true - the description of the best category will be displayed without conditions, false - otherwise)
+* (optional) <font color="purple">"theBestCategoryPercentageDisplay"</font> - true/false (boolean, true - the highest percentage of all categories will be displayed in the summary, false - otherwise)
 9. <font color="purple">"categories"</font> - true/false (boolean, true - if you want scores assigned in categories you specify/ false - otherwise)
 10. <font color="purple">"categoriesNames"</font> - names of scoring categories (string [], names of scoring categories/ empty array if you don't want scoring categories)
 11. (optional - if <font color="purple">"theBestCategorySummaryDescription"</font>: true) <font color="purple">"scoringCategoriesDescription"</font>
