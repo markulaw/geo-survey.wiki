@@ -140,7 +140,7 @@ Initially, set the following fields:
 4. (optional) <font color="purple">"mapUrlForQuestion"</font> - link to the map, which will be used only in this question (example of a free one: https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png)
 5. (optional) <font color="purple">"mapCenter"</font> - the point on which the map is centered only in this question (coordinates [latitude (number), longitude (number)])
 6. (optional) <font color="purple">"mapZoom"</font> - map zoom only in this question (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
-7. (optional) <font color="purple">"accetableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
+7. (optional) <font color="purple">"acceptableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
 8. <font color="purple">"type"</font> - GeoJSON type (string - "Polygon")
 9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [ [longitude!, latitude!], [...] ] )
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
@@ -152,7 +152,7 @@ Initially, set the following fields:
         "mapCenter": [52.114503, 19.423561],
         "mapZoom": 6.5,
         "answer": {
-          "accetableMin": 50,
+          "acceptableMin": 50,
           "geometry": {
             "type": "Polygon",
             "coordinates": [
@@ -190,7 +190,7 @@ Initially, set the following fields:
 4. (optional) <font color="purple">"mapUrlForQuestion"</font> - link to the map, which will be used only in this question (example of a free one: https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png)
 5. (optional) <font color="purple">"mapCenter"</font> - the point on which the map is centered only in this question (coordinates [latitude (number), longitude (number)])
 6. (optional) <font color="purple">"mapZoom"</font> - map zoom only in this question (number, scope: 0-18, 0 - min zoom, 18 - max zoom)
-7. (optional) <font color="purple">"accetableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
+7. (optional) <font color="purple">"acceptableMin"</font> - the minimum percentage of hits on the polygon that will be scored (number)
 8. <font color="purple">"type"</font> - GeoJSON type (string - "Polygon")
 9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [ [longitude!, latitude!], [...] ] )
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
@@ -202,7 +202,7 @@ Initially, set the following fields:
         "mapCenter": [52.114503, 19.423561],
         "mapZoom": 6.5,
         "answer": {
-          "accetableMin": 50,
+          "acceptableMin": 50,
           "geometry": {
             "type": "Polygon",
             "coordinates": [
