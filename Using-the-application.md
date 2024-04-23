@@ -50,11 +50,10 @@
 
 * see available answers in form of tables and charts by clicking the 'SHOW ANSWERS' button in 'SURVEY RESPONSES' section;
 
-![image](https://github.com/markulaw/geo-survey/assets/62136542/659eda5f-a4b4-4cba-8dde-313bfd119195)
+![image](https://github.com/markulaw/geo-survey/assets/61965733/437611ce-ecfa-4eba-82b5-b53dc79ea9b9)
 
-![image](https://github.com/markulaw/geo-survey/assets/62136542/2683acf7-7945-449a-bcf3-3da23fa5f69e)
+![image](https://github.com/markulaw/geo-survey/assets/61965733/73f16b5e-eba6-4246-bcbb-6aad67644292)
 
-![image](https://github.com/markulaw/geo-survey/assets/62136542/49ae9aec-b2a6-4721-b251-01aa62297f93)
+![image](https://github.com/markulaw/geo-survey/assets/61965733/c5ed4f44-f1a1-4c23-8b90-10d43ccd5b20)
 
-
-
+![image](https://github.com/markulaw/geo-survey/assets/61965733/ff43215e-7892-49f6-b7d0-2f2e39c36440)
