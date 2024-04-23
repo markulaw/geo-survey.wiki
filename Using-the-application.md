@@ -38,6 +38,8 @@
 
 * add a new survey, or download/delete existing ones in 'SURVEY MANAGEMENT' section (see [this instruction](https://github.com/markulaw/geo-survey/wiki/How-to-create-a-geosurvey) on how to create a proper survey .json file);
 
+  **WARNING: Deleting a survey will also remove any associated answers!**
+
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/5b1804e7-91cb-49bb-bc2c-73df45167bca)
 
 * add images to your survey, or download/delete existing ones in 'IMAGE MANAGEMENT' section;
