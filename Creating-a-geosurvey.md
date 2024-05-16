@@ -1,6 +1,5 @@
 # How to prepare a geosurvey
-The application can function as a **simple survey**, **geo-survey** (a combination of survey and digital maps) and **survey
-survey of the spatial distribution of emotions** depending on the options selected.
+The application can function as a **simple survey**, **geo-survey** (a combination of survey and digital maps) as well as a **survey of the spatial distribution of emotions** depending on the options selected.
 
 Surveys need to be prepared in JSON format, with properly formatted header and question nodes. Every survey may contain an arbitrary number of questions, and there are no limitation on combining different question types in a single survey. The instructions on preparing a survey JSON are given below. 
 First-time users are encouraged to start by modifying the sample surveys located in the '/backend/src/data/' folder.
