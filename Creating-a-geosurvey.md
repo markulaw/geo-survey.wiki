@@ -99,7 +99,7 @@ Initially, set the following fields:
 * <font color="purple">"name"</font> - category name (string) 
 * <font color="purple">"score"</font> - maximum number of points to be obtained in the category (number)
 ```json
-{
+      {
         "id": 1,
         "answerType": "Point",
         "question": "Select the building of the City Hall in Gdańsk.",
@@ -124,9 +124,10 @@ Initially, set the following fields:
             {
               "name": "Observation",
               "score": 0
-            },
+            }
           ]
-      },
+        }
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/15706ec2-c48f-4e53-84d6-3bb5fecd058a)
@@ -145,7 +146,7 @@ Initially, set the following fields:
 9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [ [longitude!, latitude!], [...] ] )
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 2,
         "answerType": "LineString",
         "question": "Show the shortest route from City Hall to Forum Gdańsk.",
@@ -176,7 +177,7 @@ Initially, set the following fields:
             ]
           }
         }
-      },
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/ae722072-dbb2-4374-a892-efdff9a478ca)
@@ -195,7 +196,7 @@ Initially, set the following fields:
 9. <font color="purple">"coordinates"</font> - coordinates of the good answer (coordinates (number) array - [ [longitude!, latitude!], [...] ] )
 10. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 3,
         "answerType": "Polygon",
         "question": "Select the area of the Main City district in Gdańsk.",
@@ -216,7 +217,7 @@ Initially, set the following fields:
             ]
           }
         }
-      },
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/6b05a4ed-c3b9-4952-a956-3ed3d467e9cf)
@@ -234,7 +235,7 @@ Initially, set the following fields:
 7. (optional) <font color="purple">"scoringCategories"</font> - as above
 
 ```json
-{
+      {
         "id": 4,
         "answerType": "SingleChoice",
         "question": "How would you rate your knowledge of Gdansk?",
@@ -245,7 +246,7 @@ Initially, set the following fields:
           "answers": ["High", "Medium", "Low"],
           "points": [1, 1, 0]
         }
-},
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/b22f4a39-1ccb-490e-b520-09d54f7e3eea)
@@ -261,7 +262,7 @@ Initially, set the following fields:
 6. <font color="purple">"points"</font> - scoring for selected answers, answer from first index -> points from first index (number [])
 7. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 5,
         "answerType": "MultipleChoice",
         "question": "Which of the following activities bring you joy in your local community? (Select all that apply)?",
@@ -272,7 +273,7 @@ Initially, set the following fields:
           "answers": ["Attending community events", "Exploring nature trails", "Visiting local parks", "Interacting with local art installations", "Participating in community sports events"],
           "points": [1, 1, 1, 0, 0]
         }
-},
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/843562a5-c29f-476f-988b-6852b7d33d7f)
@@ -291,7 +292,7 @@ Initially, set the following fields:
 6. <font color="purple">"points"</font> - scoring for selected answers, answer from first index -> points from first index (number [])
 7. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 6,
         "answerType": "SingleImage",
         "question": "Choose the place that seems safest to you.",
@@ -307,7 +308,7 @@ Initially, set the following fields:
           ],
           "points": [1, 1, 1, 0]
         }
-},
+      }
 ```
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/cf025b05-b1d3-4d05-8232-a6ff77e432bb)
 
@@ -326,7 +327,7 @@ Initially, set the following fields:
 7. <font color="purple">"points"</font> - scoring for selected answers, answer from first index -> points from first index (number [])
 8. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 7,
         "answerType": "Images",
         "question": "Point out maps that are readable to you.",
@@ -345,7 +346,7 @@ Initially, set the following fields:
           ],
           "points": [-0.25, 0.25, 0.25, -0.25, 0.25, 0.25]
         }
-}
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/61965733/f9699f04-ffbe-4763-bf8e-91a660e788f2)
@@ -362,7 +363,7 @@ Initially, set the following fields:
 7. <font color="purple">"goodAnswer"</font> - a correct answer that will be scored
 8. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 8,
         "answerType": "Slider",
         "question": "What is your percentage of satisfaction with the peacefulness of your neighborhood?",
@@ -374,7 +375,7 @@ Initially, set the following fields:
           "maxSlider": 100,
           "goodAnswer": 50
         }
-},
+      }
 ```
 
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/20ec862e-8ff2-42a4-898d-b464216bf0ef)
@@ -391,7 +392,7 @@ Initially, set the following fields:
 7. <font color="purple">"points"</font> - scoring for selected answers (number [])
 7. (optional) <font color="purple">"scoringCategories"</font> - as above
 ```json
-{
+      {
         "id": 9,
         "answerType": "Table",
         "question": "Have you visited Gdansk via:",
@@ -423,9 +424,9 @@ Initially, set the following fields:
             0,
             1,
             1
-          ],
+          ]
         }
-}
+      }
 ```
 ![image](https://github.com/markulaw/geo-survey/assets/62136542/13351ecf-7d35-4c2e-8e9d-4ba9573d0c16)
 
