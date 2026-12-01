@@ -16,5 +16,5 @@ The system features include:
 - clear division into the public survey part (/dashboard) and password-protected management part (/adminpanel);
 - possibility of filtering visible surveys by name;
 - a bilingual interface (English/Polish) with possibility to easily add further translations;
-- qualitative and quantitative analysis of the collected information using statistical techniques.
+- qualitative and quantitative analysis of the collected information using statistical techniques;
 - respondent credibility assessment based on statistical analysis of response paradata.
